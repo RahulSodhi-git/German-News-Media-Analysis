@@ -1,0 +1,24 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ─── Secrets — never commit API keys ──────────────────────
+.env
+*.key
+openai_key*.txt
+
+# ─── IDE / OS ─────────────────────────────────────────────
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# NOTE: the german_climate_news_dataset(*).csv files are intentionally committed.
