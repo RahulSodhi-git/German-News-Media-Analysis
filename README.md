@@ -1,4 +1,10 @@
-# German Climate-News Media Analysis — NLP & LLM Sentiment Evaluation
+<p align="center"><img src="assets/animated-news-pipeline.svg" alt="Animated German climate-news NLP pipeline" width="100%"></p>
+
+# German Climate-News Media Analysis
+
+<p align="center"><strong>Comparing transformer NLP and LLM sentiment across German climate coverage.</strong></p>
+
+<p align="center"><img alt="NLP" src="https://img.shields.io/badge/NLP-transformers-8A2BE2"> <img alt="German corpus" src="https://img.shields.io/badge/corpus-28k%20articles-1E90FF"> <img alt="Academic research" src="https://img.shields.io/badge/use-academic%20research-2E8B57"></p>
 
 Sentiment analysis of **climate-change coverage in German news media**, comparing
 classical **transformer NLP models** (BERT / RoBERTa) against a **large language
